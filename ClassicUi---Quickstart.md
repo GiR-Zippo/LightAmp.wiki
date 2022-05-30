@@ -1,4 +1,4 @@
-# tl;dr Version for local orchestra or playing with other bards in sync
+# tl;dr Version for playing with other bards (using the same player) in sync
 
 Just set this two boxes and you are ready to go.
 
@@ -7,3 +7,5 @@ Just set this two boxes and you are ready to go.
 Check if you are on the right track and grab your instrument.
 
 The party leader has to do the ensemble check and you have to click on "accept", in game.
+
+If someone is using the MidiBard, just tick the "Enable MidiCompat sync".
