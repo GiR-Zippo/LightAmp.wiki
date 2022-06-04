@@ -3,7 +3,7 @@
 ### Prequesits
 If you are just playing alone or with other bards together, you can skip this.
 
-Are you playing with you mb bards the following settings have to be made:
+Are you gonna play with your mb bards the following settings have to be made:
 
 ![](https://github.com/GiR-Zippo/LightAmp/blob/main/docs/ClassicUi-Performers-2.jpg)
 
