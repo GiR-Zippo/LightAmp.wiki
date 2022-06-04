@@ -6,7 +6,7 @@
 
 Here are the playback settings.
 - Hold Notes        - Holding the notes as set in the MidiFile.
-- Force Playback    - Forcing the player to play regardless of any instrument was choosen
+- Force Playback    - Forcing the player to play regardless if any instrument was choosen
 - Midi Input Device - You can choose the midi input device here, like your MidiKeyboard to play live in game
 
 
