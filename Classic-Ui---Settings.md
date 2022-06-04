@@ -1,6 +1,6 @@
 # Classic Ui - Settings
 
-![](https://github.com/GiR-Zippo/LightAmp/blob/main/docs/ClassicUi-main.jpg)
+![](https://github.com/GiR-Zippo/LightAmp/blob/main/docs/ClassicUi-Settings.jpg)
 
 ### Playback
 
